@@ -10,13 +10,13 @@ public class App {
         Author Norton = new Author("Андрэ", "Нортон");
 
         Book Dune = new Book("Дюна", Herbert, 1999);
-        Book QuinOfSun = new Book("Королева солнца", Norton,1985);
+        Book QueenOfSun = new Book("Королева солнца", Norton,1985);
 
-        System.out.println("Книга: " + QuinOfSun.getTitle() + ", автора: " + QuinOfSun.getAuthor().getFirstName() + " " + QuinOfSun.getAuthor().getSurname() + ", " + QuinOfSun.getYear() + " года издания");
+        System.out.println("Книга: " + QueenOfSun.getTitle() + ", автора: " + QueenOfSun.getAuthor().getFirstName() + " " + QueenOfSun.getAuthor().getSurname() + ", " + QueenOfSun.getYear() + " года издания");
 
-        QuinOfSun.setYear(1990);
+        QueenOfSun.setYear(1990);
 
-        System.out.println("Книга: " + QuinOfSun.getTitle() + ", автора: " + Norton.getFirstName() + " " + Norton.getSurname() + ", " + QuinOfSun.getYear() + " года издания");
+        System.out.println("Книга: " + QueenOfSun.getTitle() + ", автора: " + Norton.getFirstName() + " " + Norton.getSurname() + ", " + QueenOfSun.getYear() + " года издания");
         System.out.println("Книга: " + Dune.getTitle() + ", автора: " + Herbert.getFirstName() + " " + Herbert.getSurname() + ", " + Dune.getYear() + " года издания");
     }
 }
